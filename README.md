@@ -1,2 +1,2 @@
-# image-
+# image
 my first repository
